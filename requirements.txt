@@ -1,0 +1,7 @@
+# PyTorch is installed separately with the CUDA index (see README / scripts/setup.ps1).
+qwen-asr
+pyside6
+silero-vad
+soundfile
+librosa
+imageio-ffmpeg
